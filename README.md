@@ -24,7 +24,7 @@ A lightweight, permanent binary patcher for the Steam version of **Dragon Quest 
 
 ## Option B: Run from Source (`.py` + `.bat`)
 If you already have Python installed and prefer running the uncompiled source code:
-1. Download **`DQB_Camera_Height.py`** and **`Run_Camera_Patcher.bat`** into your *Dragon Quest Builders* folder.
+1. Download **`DQB.Camera.Patcher.zip`** and unzip it into your *Dragon Quest Builders* folder.
 2. Double-click **`Run_Camera_Patcher.bat`** (or run `python DQB_Camera_Height.py`).
 3. Enter **`1.15`** (or your preferred height) and press **Enter**.
 
